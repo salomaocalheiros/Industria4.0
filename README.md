@@ -1,4 +1,4 @@
-﻿# Industria4.0
+# Industria4.0
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square)
 
@@ -10,11 +10,11 @@
 
 ## Como rodar
 
-### PrÃ©-requisitos
+### Pré-requisitos
 
 - Python 3.10+
 
-### InstalaÃ§Ã£o
+### Instalação
 
 ```bash
 git clone https://github.com/salomaocalheiros/Industria4.0.git
@@ -22,7 +22,7 @@ cd Industria4.0
 pip install -r requirements.txt
 ```
 
-### ExecuÃ§Ã£o
+### Execução
 
 ```bash
 python main.py
@@ -59,10 +59,10 @@ Industria4.0/
 └── test.py
 ```
 
-## ContribuiÃ§Ã£o
+## Contribuição
 
-ContribuiÃ§Ãµes sÃ£o bem-vindas. Abra uma issue ou envie um pull request.
+Contribuições são bem-vindas. Abra uma issue ou envie um pull request.
 
 ---
 
-**Autor:** [SalomÃ£o Calheiros](https://github.com/salomaocalheiros)
+**Autor:** [Salomão Calheiros](https://github.com/salomaocalheiros)
